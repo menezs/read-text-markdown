@@ -1,0 +1,386 @@
+/* Streamlit Overrides */
+.stApp {
+    background-color: #0e1117;
+}
+
+.stApp > header {
+    background-color: #0e1117 !important;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #0a0a12 !important;
+    border-right: 1px solid #1e1e2e;
+}
+
+section[data-testid="stSidebar"] .stSelectbox label,
+section[data-testid="stSidebar"] .stTextInput label,
+section[data-testid="stSidebar"] .stNumberInput label {
+    color: #6c6c8a !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+section[data-testid="stSidebar"] .stSelectbox div[data-baseweb="select"] > div,
+section[data-testid="stSidebar"] .stTextInput input,
+section[data-testid="stSidebar"] .stNumberInput input {
+    background-color: #1e1e2e !important;
+    border: 1px solid #2e2e3e !important;
+    border-radius: 6px !important;
+    color: #e0e0e0 !important;
+}
+
+section[data-testid="stSidebar"] .stSelectbox div[data-baseweb="select"] > div:hover,
+section[data-testid="stSidebar"] .stTextInput input:hover,
+section[data-testid="stSidebar"] .stNumberInput input:hover {
+    border-color: #3e3e5e !important;
+}
+
+/* Metrics */
+div[data-testid="stMetric"] {
+    background-color: #111319;
+    border: 1px solid #1e1e2e;
+    border-radius: 8px;
+    padding: 12px 16px;
+}
+
+div[data-testid="stMetric"] label {
+    color: #6c6c8a !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+div[data-testid="stMetric"] div[data-testid="stMetricValue"] {
+    color: #e0e0e0 !important;
+    font-size: 22px !important;
+    font-weight: 700 !important;
+}
+
+/* Buttons */
+.stButton > button {
+    background-color: #1e1e2e !important;
+    border: 1px solid #2e2e3e !important;
+    border-radius: 6px !important;
+    color: #e0e0e0 !important;
+    font-size: 13px !important;
+    transition: all 0.15s ease !important;
+}
+
+.stButton > button:hover {
+    background-color: #2e2e3e !important;
+    border-color: #3e3e5e !important;
+    color: #ffffff !important;
+}
+
+.stButton > button:active {
+    background-color: #3e3e5e !important;
+}
+
+.stButton > button:disabled {
+    opacity: 0.4 !important;
+    cursor: not-allowed !important;
+}
+
+/* Expander */
+.streamlit-expanderHeader {
+    color: #8b8ba8 !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    background-color: #111319 !important;
+    border-radius: 6px !important;
+}
+
+.streamlit-expanderHeader:hover {
+    color: #e0e0e0 !important;
+}
+
+.streamlit-expanderContent {
+    background-color: #0e1117 !important;
+    border: 1px solid #1e1e2e !important;
+    border-radius: 0 0 6px 6px !important;
+    padding: 12px !important;
+}
+
+/* Code blocks */
+.stCodeBlock {
+    background-color: #0a0a12 !important;
+    border: 1px solid #1e1e2e !important;
+    border-radius: 6px !important;
+}
+
+/* Info / Warning / Error */
+.stAlert {
+    border-radius: 8px !important;
+    border: none !important;
+}
+
+div.stInfo {
+    background-color: #1a1a2e !important;
+    border-left: 3px solid #60a5fa !important;
+}
+
+div.stWarning {
+    background-color: #3a2a1a !important;
+    border-left: 3px solid #fbbf24 !important;
+}
+
+div.stError {
+    background-color: #3a1a1a !important;
+    border-left: 3px solid #f87171 !important;
+}
+
+/* Markdown */
+.stMarkdown p {
+    line-height: 1.65;
+    color: #d0d0d8;
+}
+
+.stMarkdown h1, .stMarkdown h2, .stMarkdown h3 {
+    color: #f0f0f0;
+}
+
+.stMarkdown code {
+    background: #1a1a2e !important;
+    color: #c0c0e0 !important;
+    padding: 2px 6px !important;
+    border-radius: 3px !important;
+    font-size: 0.9em !important;
+}
+
+.stMarkdown pre {
+    background: #0a0a12 !important;
+    border: 1px solid #1e1e2e !important;
+    border-radius: 6px !important;
+    padding: 12px 16px !important;
+}
+
+.stMarkdown pre code {
+    background: none !important;
+    padding: 0 !important;
+}
+
+.stMarkdown blockquote {
+    border-left: 3px solid #3b3b5c !important;
+    color: #a0a0b8 !important;
+    background: #0a0a12 !important;
+    padding: 0.3em 1em !important;
+    border-radius: 0 4px 4px 0 !important;
+}
+
+.stMarkdown table {
+    border-collapse: collapse;
+    margin: 0.5em 0;
+    width: 100%;
+}
+
+.stMarkdown th {
+    background: #1a1a2e !important;
+    border: 1px solid #2e2e3e !important;
+    padding: 8px 12px !important;
+    color: #c0c0d8 !important;
+    font-weight: 600 !important;
+}
+
+.stMarkdown td {
+    background: #0e1117 !important;
+    border: 1px solid #2e2e3e !important;
+    padding: 8px 12px !important;
+    color: #d0d0d8 !important;
+}
+
+/* Divider */
+hr {
+    border-color: #1e1e2e !important;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 0;
+    border-bottom: 1px solid #1e1e2e;
+}
+
+.stTabs [data-baseweb="tab"] {
+    color: #6c6c8a !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+}
+
+.stTabs [aria-selected="true"] {
+    color: #e0e0e0 !important;
+    border-bottom-color: #60a5fa !important;
+}
+
+/* Radio */
+.stRadio label {
+    color: #e0e0e0 !important;
+}
+
+.stRadio div[role="radiogroup"] {
+    gap: 4px !important;
+}
+
+/* Number input */
+.stNumberInput input {
+    background-color: #1e1e2e !important;
+    border: 1px solid #2e2e3e !important;
+    border-radius: 6px !important;
+    color: #e0e0e0 !important;
+}
+
+/* Selectbox dropdown */
+div[data-baseweb="select"] > div {
+    background-color: #1e1e2e !important;
+    border: 1px solid #2e2e3e !important;
+    border-radius: 6px !important;
+}
+
+div[data-baseweb="select"] ul {
+    background-color: #1e1e2e !important;
+    border: 1px solid #2e2e3e !important;
+}
+
+div[data-baseweb="select"] li {
+    color: #e0e0e0 !important;
+}
+
+div[data-baseweb="select"] li:hover {
+    background-color: #2e2e3e !important;
+}
+
+/* Tooltip */
+div[data-baseweb="tooltip"] {
+    background-color: #1e1e2e !important;
+    border: 1px solid #2e2e3e !important;
+    color: #e0e0e0 !important;
+}
+
+/* Toast */
+div[data-testid="stToast"] {
+    background-color: #1a3a2a !important;
+    color: #4ade80 !important;
+    border: 1px solid #2a5a3a !important;
+}
+
+/* Container */
+div[data-testid="stVerticalBlock"] {
+    gap: 0.5rem !important;
+}
+
+/* Column gap */
+div[data-testid="column"] {
+    gap: 0 !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #2e2e3e;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #3e3e5e;
+}
+
+/* Spinner */
+div[data-testid="stSpinner"] {
+    border-color: #3b3b5c !important;
+    border-top-color: #60a5fa !important;
+}
+
+/* Context indicator */
+.context-indicator {
+    background: #111319;
+    border: 1px solid #1e1e2e;
+    border-radius: 8px;
+    padding: 10px 16px;
+    margin-bottom: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: center;
+    font-size: 13px;
+}
+
+.context-indicator .context-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.context-indicator .context-label {
+    color: #6c6c8a;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.context-indicator .context-value {
+    color: #e0e0e0;
+    font-weight: 500;
+}
+
+.copy-prompt-btn {
+    margin-left: auto;
+    padding: 5px 14px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    background: #1a1a2e;
+    color: #fbbf24;
+    border: 1.5px solid #fbbf24;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.15s;
+    white-space: nowrap;
+    box-shadow: 0 0 6px rgba(251, 191, 36, 0.15);
+}
+
+.copy-prompt-btn:hover {
+    background: #2a2a1e;
+    color: #fcd34d;
+    border-color: #fcd34d;
+    box-shadow: 0 0 10px rgba(251, 191, 36, 0.25);
+}
+
+.copy-prompt-btn:active {
+    background: #3a3a1e;
+}
+
+@media (max-width: 768px) {
+    section[data-testid="stSidebar"] {
+        width: 260px !important;
+    }
+    .context-indicator {
+        gap: 8px;
+        font-size: 11px;
+        padding: 8px 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    section[data-testid="stSidebar"] {
+        width: 100% !important;
+        min-width: 0 !important;
+    }
+    .stApp > header {
+        height: 0 !important;
+        min-height: 0 !important;
+    }
+}
+
