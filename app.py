@@ -59,6 +59,7 @@ Critical Rules:
 - Only classify as CONTRADICTED when the evidence clearly conflicts with the claim
 
 Instructions:
+- Always reply in Brazilian Portuguese.
 - Respond ONLY with valid JSON
 - Do not include markdown
 - Do not include explanations outside the JSON
