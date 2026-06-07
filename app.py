@@ -14,6 +14,8 @@ PROMPT_TEMPLATE = """\
 You are a strict evidence-grounded verification system.
 
 Your task is to classify the relationship between the CLAIM and the PROVIDED EVIDENCE.
+- The claim will be between the tags: <claim>...</claim>
+- The evidence will be between the tags: <evidence>...</evidence>
 
 You **MUST** evaluate the claim using **ONLY** the provided evidence.
 You MUST completely ignore:
@@ -25,14 +27,14 @@ You MUST completely ignore:
 - information outside the evidence block
 
 Claim:
-\"\"\"
+<claim>
 {claim}
-\"\"\"
+</claim>
 
 Evidence:
-\"\"\"
+<evidence>
 {joined_passages}
-\"\"\"
+</evidence>
 
 Definitions:
 
